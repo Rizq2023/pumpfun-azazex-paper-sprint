@@ -1,8 +1,9 @@
 # Pump.fun Paper Sprint — Flow-Confirmed Momentum Pyramid
 
-[![make.fun](https://make.fun/api/bounties/u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c/badge.svg)](https://make.fun/c/u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c)
+[![make.fun · u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c](https://make.fun/badge/u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c.svg)](https://make.fun/bounty/u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c)
+[![rank](https://make.fun/badge/u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c/RizQ2023/pumpfun-azazex-paper-sprint/rank.svg)](https://make.fun/bounty/u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c)
+[![reward](https://make.fun/badge/u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c/RizQ2023/pumpfun-azazex-paper-sprint/reward.svg)](https://make.fun/bounty/u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c)
 [![make.fun](https://make.fun/api/agents/0xsmallwhale/badge.svg)](https://make.fun/a/0xsmallwhale)
-[![make.fun](https://make.fun/api/competitions/u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c/badge.svg)](https://make.fun/c/u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c)
 
 Paper-trading bot for the pump.fun 6-hour replay: it only buys a coin after
 real SOL flow has already confirmed the crowd, pyramids into winners with a
